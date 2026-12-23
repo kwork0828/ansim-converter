@@ -1,0 +1,27 @@
+# 실제 자료가 실수로 올라가지 않게 막는다
+*.ansim
+*.xls
+*.xlsx
+*.xlsm
+*.csv
+*.tsv
+*.doc
+*.docx
+*.ppt
+*.pptx
+*.hwp
+*.hwpx
+*.pdf
+*.txt
+*.zip
+!/test/samples/명단.csv
+!/test/samples/상담일지_가상.xlsx
+!/test/samples/이력서_한가온.pdf
+!/test/samples/포트폴리오.pptx
+!/test/samples/한가온_이력서.docx
+
+# 시험하면서 생기는 것
+/test/shots/
+/test/dl*/
+/test/prof_*/
+/dist/

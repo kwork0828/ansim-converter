@@ -1,0 +1,6 @@
+# 줄바꿈을 바꾸지 않는다(내려받은 파일이 원본과 똑같게)
+* -text
+*.js diff
+*.md diff
+*.css diff
+*.html -diff
